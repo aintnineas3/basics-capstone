@@ -6,7 +6,7 @@
 }
 
 body {
-    background: #fffaf3;
+    background: #2e5939;
     color: #333;
 }
 
@@ -70,11 +70,12 @@ nav a:hover {
 .recipes {
     padding: 50px 8%;
     text-align: center;
+    color: #070707;
 }
 
 .recipes h2 {
     margin-bottom: 15px;
-    color: #301ca0;
+    color: #f8f5f5;
 }
 
 .recipes > p {
@@ -85,7 +86,7 @@ nav a:hover {
     width: 80%;
     max-width: 450px;
     padding: 13px;
-    margin-bottom: 30px;
+    margin-bottom: 30px;    
     border: 1px solid #ccc;
     border-radius: 8px;
 }
@@ -122,7 +123,7 @@ nav a:hover {
 
 .recipe-card p {
     margin: 10px;
-    color: #666;
+    color: #0b0b0b;
     min-height: 45px;
     line-height: 1.5;
 }
