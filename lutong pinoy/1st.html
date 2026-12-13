@@ -9,7 +9,8 @@
 <body>
 
     <header>
-           <h1 align="center">🍴 Foodie Kitchen</h1>
+        <h1>Lutong Pinoy 🍴</h1>
+
         <nav>
             <a href="#home">Home</a>
             <a href="#recipes">Recipes</a>
@@ -24,6 +25,7 @@
     </section>
 
     <section class="recipes" id="recipes">
+
         <h2>Our Popular Recipes</h2>
         <p>Choose your favorite food or let us surprise you!</p>
 
@@ -33,109 +35,75 @@
 
         <br><br>
 
-        <input type="text" id="search"
-        placeholder="Search for a recipe...">
+        <input
+            type="text"
+            id="search"
+            placeholder="Search for a recipe..."
+        >
 
         <div class="recipe-container" id="recipeContainer">
 
             <div class="recipe-card">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV2hgRLkm_zMhrQE24FfOCZJQO5cKHdh8nOOd07SEqQ3B_8nrruDyPMXA&s=10"
-                alt="adobo">
-                <h3><b>adobo</b></h3>
-                <p> <b>a popular Filipino dish and cooking method where meat, seafood, or vegetables are marinated and slowly simmered in vinegar, soy sauce or salt, garlic, bay leaves, and black peppercorns until tender</b></p>
-                <button onclick="showRecipe('pasta')">
-                    View Recipe
-                </button>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV2hgRLkm_zMhrQE24FfOCZJQO5cKHdh8nOOd07SEqQ3B_8nrruDyPMXA&s=10" alt="Adobo">
+                <h3>Adobo</h3>
+                <p>A popular Filipino dish cooked with meat, vinegar, soy sauce, garlic, and spices.</p>
+                <button onclick="showRecipe('pasta')">View Recipe</button>
             </div>
 
             <div class="recipe-card">
-                <img src="https://www.feastingathome.com/wp-content/uploads/2022/02/Filipino-Sinigang-Soup-15.jpg"
-                alt="Fresh Salad">
-                <h3><b>Sinigang</b></h3>
-                <p>a classic Filipino sour soup or stew made with a savory, tangy broth, simmered meats or seafood, and fresh vegetablesx</p>
-                <button onclick="showRecipe('salad')">
-                    View Recipe
-                </button>
+                <img src="https://www.feastingathome.com/wp-content/uploads/2022/02/Filipino-Sinigang-Soup-15.jpg" alt="Sinigang">
+                <h3>Sinigang</h3>
+                <p>A classic Filipino sour soup with a savory broth, meat, and fresh vegetables.</p>
+                <button onclick="showRecipe('salad')">View Recipe</button>
             </div>
 
             <div class="recipe-card">
-                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
-                alt="Homemade Pizza">
-                <h3>Homemade Pizza</h3>
-                <p>Cheesy pizza with delicious toppings.</p>
-                <button onclick="showRecipe('pizza')">
-                    View Recipe
-                </button>
+                <img src="https://i.pinimg.com/1200x/eb/13/dd/eb13dd41b08cbb9fa7858b12e0add29f.jpg">
+                <h3>Halo-Halo</h3>
+                <p>Halo-Halo is a popular Filipino dessert made with crushed or shaved ice, milk, sweetened fruits, beans, and other toppings. Its name means "mix-mix" because everything is combined before eating.</p>
+                <button onclick="showRecipe('halohalo')">View Recipe</button>
             </div>
 
             <div class="recipe-card">
-                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
-                alt="Homemade Pizza">
-                <h3>Homemade Pizza</h3>
-                <p>Cheesy pizza with delicious toppings.</p>
-                <button onclick="showRecipe('pizza')">
-                    View Recipe
-                </button>
+                <img src="https://i.pinimg.com/736x/83/64/a3/8364a3c4b634610f1520e79f231da75f.jpg" alt="Pancit">
+                <h3>Pancit</h3>
+                <p>Filipino rice noodles mixed with vegetables and meat.</p>
+                <button onclick="showRecipe('pancit')">View Recipe</button>
             </div>
 
             <div class="recipe-card">
-                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
-                alt="Homemade Pizza">
-                <h3>Homemade Pizza</h3>
-                <p>Cheesy pizza with delicious toppings.</p>
-                <button onclick="showRecipe('pizza')">
-                    View Recipe
-                </button>
+                <img src="https://i.pinimg.com/1200x/e2/95/a8/e295a8e416096d4172669cb4649e4ae8.jpg" alt="Kare Kare">
+                <h3>Kare-Kare</h3>
+                <p>A Filipino stew with a rich peanut-based sauce and vegetables.</p>
+                <button onclick="showRecipe('karekare')">View Recipe</button>
             </div>
 
             <div class="recipe-card">
-                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
-                alt="Homemade Pizza">
-                <h3>Homemade Pizza</h3>
-                <p>Cheesy pizza with delicious toppings.</p>
-                <button onclick="showRecipe('pizza')">
-                    View Recipe
-                </button>
+                <img src="https://i.pinimg.com/736x/9b/d5/a8/9bd5a8f5ab688adc4d599b5d2e5d7e8c.jpg" alt="Bicol Express">
+                <h3>Bicol Express</h3>
+                <p>A spicy Filipino dish cooked with coconut milk and chili.</p>
+                <button onclick="showRecipe('bicol')">View Recipe</button>
             </div>
 
             <div class="recipe-card">
-                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
-                alt="Homemade Pizza">
-                <h3>Homemade Pizza</h3>
-                <p>Cheesy pizza with delicious toppings.</p>
-                <button onclick="showRecipe('pizza')">
-                    View Recipe
-                </button>
+                <img src="https://i.pinimg.com/236x/10/76/de/1076de9b032d8cd1ec17640c8abdea0a.jpg" alt="Bicol Express">
+                <h3>Chicken Tinola</h3>
+                <p>A savory chicken soup.</p>
+                <button onclick="showRecipe('tinola')">View Recipe</button>
             </div>
 
             <div class="recipe-card">
-                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
-                alt="Homemade Pizza">
-                <h3>Homemade Pizza</h3>
-                <p>Cheesy pizza with delicious toppings.</p>
-                <button onclick="showRecipe('pizza')">
-                    View Recipe
-                </button>
+                <img src="https://i.pinimg.com/1200x/66/7b/98/667b9875a287a726ec150e9cf311fbda.jpg" alt="Bicol Express">
+                <h3>Turon</h3>
+                <p>A sweet and savory snack</p>
+                <button onclick="showRecipe('turon')">View Recipe</button>
             </div>
 
             <div class="recipe-card">
-                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
-                alt="Homemade Pizza">
-                <h3>Homemade Pizza</h3>
-                <p>Cheesy pizza with delicious toppings.</p>
-                <button onclick="showRecipe('pizza')">
-                    View Recipe
-                </button>
-            </div>
-
-            <div class="recipe-card">
-                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
-                alt="Homemade Pizza">
-                <h3>Homemade Pizza</h3>
-                <p>Cheesy pizza with delicious toppings.</p>
-                <button onclick="showRecipe('pizza')">
-                    View Recipe
-                </button>
+                <img src="https://i.pinimg.com/736x/a6/cc/95/a6cc95bcbd3bea4988a0c438e40d8462.jpg" alt="Bicol Express">
+                <h3>Suman</h3>
+                <p>A traditional Filipino delicacy made from glutinous rice and coconut milk, wrapped in banana leaves and steamed until soft and sticky. Often served with sugar, ripe mangoes, or hot chocolate.</p>
+                <button onclick="showRecipe('suman')">View Recipe</button>
             </div>
 
         </div>
@@ -153,6 +121,33 @@
         <p>© 2026 Foodie Kitchen | All Rights Reserved</p>
     </footer>
 
+
+    <!-- Recipe Details Modal -->
+    <div id="recipeModal" class="modal">
+
+        <div class="modal-content">
+
+            <button class="close-btn" onclick="closeRecipe()">×</button>
+
+            <img id="modalImage" src="" alt="Recipe Image">
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+
+            <h3>🛒 Ingredients</h3>
+            <ul id="modalIngredients"></ul>
+
+            <h3>👨‍🍳 Cooking Instructions</h3>
+            <ol id="modalInstructions"></ol>
+
+            <p class="enjoy-text">Enjoy cooking! ❤️</p>
+
+        </div>
+    </div>
+
+
     <script src="3rd.js"></script>
+
 </body>
 </html>
