@@ -81,7 +81,7 @@ const recipes = {
 
     tinola: {
         name: "Tinola",
-        image: "https://i.pinimg.com/236x/10/76/de/1076de9b032d8cd1ec17640c8abdea0a.jpg",
+        image: "https://i.pinimg.com/1200x/72/05/52/720552b94f773b338599eb8163cbcacb.jpg",
         description: "Chicken Tinola is a traditional Filipino soup made with chicken, ginger, green papaya, and leafy vegetables. It has a light and comforting broth, making it a favorite home-cooked meal.",
         ingredients: [
             "500 g chicken",
@@ -159,7 +159,7 @@ const recipes = {
 
     suman: {
         name: "Suman",
-        image: "https://i.pinimg.com/736x/a6/cc/95/a6cc95bcbd3bea4988a0c438e40d8462.jpg",
+        image: "https://i.pinimg.com/1200x/fe/3c/e4/fe3ce4272a7cc0243d85625ec5b59ed0.jpg",
         description: "Suman is a popular Filipino rice cake commonly enjoyed as breakfast or an afternoon snack. It is made from glutinous rice cooked with coconut milk and a little salt, then wrapped in banana leaves and steamed until tender. Different regions have their own versions, including varieties flavored with sugar or ube.",
         ingredients: [
             "2 cups glutinous rice",
