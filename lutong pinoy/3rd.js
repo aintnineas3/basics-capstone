@@ -52,6 +52,33 @@ const recipes = {
         ],
     },
 
+    biko: {
+        name: "Biko",
+        image: "https://i.pinimg.com/1200x/dd/30/58/dd30583aed8f06d31ea0c610229a83d3.jpg",
+        description: "Biko is a popular Filipino kakanin commonly served during celebrations, holidays, and family gatherings. It is made by cooking sticky rice with coconut milk and brown sugar until thick and sweet. It is usually placed on a tray lined with banana leaves and topped with latik, giving it a rich coconut flavor.",
+        ingredients: [
+            "2 cups glutinous rice",
+            "2 cups coconut milk",
+            "1 cup brown sugar",
+            "1/2 teaspoon salt",
+            "1 teaspoon vanilla extract (optional)",
+            "Banana leaves for lining",
+            "1 cup coconut cream for latik"
+        ],
+        instructions: [
+            "Wash the glutinous rice and drain.",
+            "Cook the rice with water until tender.",
+            "Combine coconut milk, brown sugar, and salt in a separate pan.",
+            "Heat while stirring until the sugar dissolves.",
+            "Add the cooked sticky rice to the coconut mixture.",
+            "Stir until thick and sticky.",
+            "Transfer into a tray lined with banana leaves.",
+            "Cook coconut cream over low heat until golden coconut curds form.",
+            "Spread the latik over the biko.",
+            "Allow to cool before slicing and serving."
+        ],
+    },
+
     tinola: {
         name: "Tinola",
         image: "https://i.pinimg.com/236x/10/76/de/1076de9b032d8cd1ec17640c8abdea0a.jpg",
@@ -79,7 +106,7 @@ const recipes = {
         ]
     },
 
-        halohalo: {
+    halohalo: {
         name: "Halo-Halo",
         image: "https://i.pinimg.com/1200x/eb/13/dd/eb13dd41b08cbb9fa7858b12e0add29f.jpg",
         description: "Halo-Halo is a popular Filipino dessert made with crushed or shaved ice, milk, sweetened fruits, beans, and other toppings. Its name means mix-mix because everything is combined before eating.",
@@ -95,15 +122,13 @@ const recipes = {
             "Pinipig or rice flakes",
         ],
         instructions: [
-            "Preheat the oven to 200°C.",
-            "Place the pizza dough on a baking tray.",
-            "Spread tomato sauce over the dough.",
-            "Add mozzarella cheese.",
-            "Arrange ham, mushrooms, bell peppers, and onions.",
-            "Sprinkle dried oregano on top.",
-            "Bake for 12–15 minutes or until the crust is golden and cheese melts.",
-            "Allow it to cool slightly.",
-            "Slice and enjoy your homemade pizza!"
+            "Prepare a tall glass.",
+            "Add sweetened banana, jackfruit, beans, and nata de coco.",
+            "Fill the glass with shaved ice.",
+            "Pour evaporated milk over the ice.",
+            "Add ube ice cream and leche flan on top.",
+            "Sprinkle with pinipig.",
+            "Mix everything together before enjoying.",
         ]
     },
 
@@ -132,9 +157,9 @@ const recipes = {
         ]
     },
 
-        suman: {
+    suman: {
         name: "Suman",
-        image: "https://i.pinimg.com/1200x/66/7b/98/667b9875a287a726ec150e9cf311fbda.jpg",
+        image: "https://i.pinimg.com/736x/a6/cc/95/a6cc95bcbd3bea4988a0c438e40d8462.jpg",
         description: "Suman is a popular Filipino rice cake commonly enjoyed as breakfast or an afternoon snack. It is made from glutinous rice cooked with coconut milk and a little salt, then wrapped in banana leaves and steamed until tender. Different regions have their own versions, including varieties flavored with sugar or ube.",
         ingredients: [
             "2 cups glutinous rice",
@@ -216,6 +241,136 @@ const recipes = {
         ]
     },
 
+    paksiw: {
+        name: "Lechon Paksiw",
+        image: "https://i.pinimg.com/1200x/7e/7f/6b/7e7f6b014789f25c1f41f90f9a18f96b.jpg",
+        description: "Lechon Paksiw is a popular Filipino dish commonly prepared using leftover lechon. The roasted pork is simmered in a flavorful sauce made with vinegar, garlic, onions, liver sauce, and seasonings. It is known for its rich, slightly sweet, and tangy taste. It is also a practical way of turning leftover lechon into another delicious meal.",
+        ingredients: [
+            "500 g leftover lechon",
+            "1 onion, sliced",
+            "4 cloves garlic, minced",
+            "1/2 cup vinegar",
+            "1/2 cup water",
+            "1/2 cup lechon sauce or liver sauce",
+            "2 bay leaves",
+            "2 tablespoons brown sugar",
+            "1 teaspoon whole peppercorns",
+            "Salt and pepper to taste"
+        ],
+        instructions: [
+            "Cut the leftover lechon into serving pieces.",
+            "Sauté garlic and onion until fragrant.",
+            "Add the lechon pieces and stir.",
+            "Pour in vinegar and water.",
+            "Add lechon sauce, bay leaves, peppercorns, and brown sugar.",
+            "Simmer until the pork is tender and the sauce thickens.",
+            "Season with salt and pepper.",
+            "Serve hot with steamed rice."
+
+        ]
+    },
+
+    puso: {
+        name: "Lechon Paksiw",
+        image: "https://i.pinimg.com/736x/a3/df/a4/a3dfa432cd239071c6af8d4824e2f523.jpg",
+        description: "Puso, also known as hanging rice, is a popular Cebuano food made from rice wrapped inside intricately woven coconut leaves. The rice is placed inside the leaf pouch and boiled until fully cooked. Its unique diamond-shaped appearance and convenient packaging make it a familiar part of Cebu's food culture, especially when paired with barbecue, lechon, and grilled seafood.",
+        ingredients: [
+            "2 cups uncooked rice",
+            "Woven young coconut leaves (puso wrappers)",
+            "Water"
+        ],
+        instructions: [
+            "Wash the uncooked rice thoroughly.",
+            "Prepare the woven coconut leaf wrappers.",
+            "Fill each wrapper about halfway with uncooked rice.",
+            "Secure the opening of each wrapper.",
+            "Place the wrapped rice in a large pot.",
+            "Add enough water to cover the rice packets.",
+            "Boil until the rice is fully cooked and firm.",
+            "Remove the puso and allow it to drain.",
+            "Serve with grilled meat or other Filipino dishes."
+        ]
+    },
+
+    taho: {
+        name: "Taho",
+        image: "https://i.pinimg.com/1200x/08/f0/c3/08f0c3af61e84afeb46122d0dc3b27e9.jpg",
+        description: "Taho is a traditional Filipino snack commonly sold by street vendors known as magtataho. It consists of warm silken tofu topped with sweet caramel-like syrup called arnibal and small tapioca pearls called sago. It is usually served in cups and enjoyed as a morning snack.",
+        ingredients: [
+            "500 g silken tofu",
+            "1/2 cup brown sugar",
+            "1/2 cup water",
+            "1/2 cup cooked sago pearls",
+            "1 teaspoon vanilla extract (optional)"
+        ],
+        instructions: [
+            "Steam or gently heat the silken tofu until warm.",
+            "Combine brown sugar and water in a saucepan.",
+            "Heat while stirring until the sugar dissolves.",
+            "Add vanilla extract if desired.",
+            "Prepare the cooked sago pearls.",
+            "Place warm tofu into serving cups.",
+            "Pour the brown sugar syrup over the tofu.",
+            "Add sago pearls on top.",
+            "Serve warm.",
+        ]
+    },
+
+    lechon: {
+        name: "Lechon",
+        image: "https://i.pinimg.com/1200x/cc/25/e0/cc25e0ea7559a0381f59f7333100f730.jpg",
+        description: "Lechon is one of the most iconic dishes in Filipino cuisine. It is prepared by seasoning a whole pig with herbs and spices before slowly roasting it until the skin becomes crispy and the meat becomes tender. It is commonly served during fiestas, birthdays, weddings, and family gatherings. Cebu is particularly famous for its flavorful version of lechon.",
+        ingredients: [
+            "1 whole dressed pig (prepared by a professional)",
+            "Garlic",
+            "Lemongrass",
+            "Onion",
+            "Salt",
+            "Black pepper",
+            "Bay leaves",
+            "Spring onions"
+        ],
+        instructions: [
+            "Clean and prepare the dressed pig.",
+            "Prepare garlic, lemongrass, onion, salt, and pepper.",
+            "Season the inside of the pig with the mixture.",
+            "Add bay leaves and spring onions for aroma.",
+            "Have an experienced cook handle the roasting process.",
+            "Roast until fully cooked with golden crispy skin.",
+            "Allow it to rest before carving.",
+            "Serve with lechon sauce or vinegar dipping sauce."
+
+        ]
+    },
+
+    otap: {
+        name: "Otap",
+        image: "https://i.pinimg.com/1200x/3c/c6/6a/3cc66a494797aa88d0e41bd65badca94.jpg",
+        description: "Otap is a popular Filipino biscuit that originated in Cebu. It is made from layers of thin pastry dough coated with sugar and baked until crisp. Its delicate, flaky texture and sweet taste make it a well-loved snack and pasalubong (souvenir treat) for visitors.",
+        ingredients: [
+            "2 cups all-purpose flour",
+            "1/2 cup butter or margarine",
+            "1/4 cup sugar",
+            "1/2 teaspoon salt",
+            "1/2 cup water",
+            "Extra sugar for coating"
+        ],
+        instructions: [
+            "Combine flour, sugar, and salt in a mixing bowl.",
+            "Add butter and mix until crumbly.",
+            "Gradually add water until a dough forms.",
+            "Knead gently until smooth.",
+            "Roll the dough into a thin sheet.",
+            "Fold and roll several times to create layers.",
+            "Cut into small oval-shaped pieces.",
+            "Sprinkle sugar over each piece.",
+            "Arrange on a baking tray.",
+            "Bake at 180°C until golden and crisp.",
+            "Allow to cool before serving."
+
+        ]
+    },
+
     bicol: {
         name: "Bicol Express",
         image: "https://i.pinimg.com/736x/9b/d5/a8/9bd5a8f5ab688adc4d599b5d2e5d7e8c.jpg",
@@ -245,7 +400,6 @@ const recipes = {
 };
 
 
-// DISPLAY RECIPE MODAL
 function showRecipe(food) {
     const recipe = recipes[food];
 
